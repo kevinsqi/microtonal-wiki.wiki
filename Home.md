@@ -22,6 +22,7 @@ Play a bunch of examples to explore different tunings.
 * Brendan Byrnes - Piece for two 22EDO electric guitars" (22EDO) https://www.youtube.com/watch?v=35ZTvwQG-oA
 * 72-EDO algorithmic IDM in Pure Data
  (72EDO) https://www.youtube.com/watch?v=d4t5B6nPQGg
+* ClubhOuseFunk - (19 EDO - microtonal funk) -- DMT https://www.youtube.com/watch?v=6ODu-7eD0-s
 
 ---- 
 
