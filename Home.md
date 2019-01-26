@@ -37,6 +37,7 @@ talk ideas
 music to play ideas
 
 * funny clip arthur - https://youtu.be/taCNT81k1v8
+* 21EDO microtonal industrial https://www.reddit.com/r/microtonal/comments/8sa97q/microtonal_industrial_if_thats_a_thing_21_edo/
 * Microtonal guitar duo https://youtu.be/JT0z2nOyUlg
 
 
