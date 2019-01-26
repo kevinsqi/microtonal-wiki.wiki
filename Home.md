@@ -2,6 +2,7 @@
 
 * Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
 * Transcribe The Juggler in 19EDO
+* Transcribe Sevish Droplet?
 
 ## Presentation outline
 
@@ -9,12 +10,20 @@ Briefly describe what microtonal music is. Visualize the difference between 12ED
 
 Play a bunch of examples to explore different tunings.
 
+* Sevish - Droplet (53EDO, orwell[9]) https://www.youtube.com/watch?v=xVZy9GUeMqY
+  * orwell[9] = 1, 1.09, 1.166, 1.25, 1.28, 1.375, 1.5, 1.75
 * Kirby Superstar 24EDO (quartertones) https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
 * The Juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
   * Play it, then try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
 * Sevish - What Year Is This? (19EDO + just intonation) https://youtu.be/hjCQcwqK9wE
 
 ---- 
+
+
+----
+
+## music and ideas
+
 talk ideas
 
 * put on sevish and ask audience what they hear different. bring own bose speaker
@@ -22,22 +31,12 @@ talk ideas
 * demonstrate what the most common microtone software looks like (crazy)
 * show the illuminati images
 
-----
-
-## music and ideas
-
-
-sevish droplet
 
 https://youtu.be/VjJgk9r_A_M
-
 https://youtu.be/23ImVLezV4c
 https://youtu.be/JT0z2nOyUlg
 
 funny clip arthur - https://youtu.be/taCNT81k1v8
-
-transcribe droplet?
-orwell[9] = 1, 1.09, 1.166, 1.25, 1.28, 1.375, 1.5, 1.75
 
 ## References
 
