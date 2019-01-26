@@ -16,6 +16,8 @@ Play a bunch of examples to explore different tunings.
 * The Juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
   * Play it, then try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
 * Sevish - What Year Is This? (19EDO + just intonation) https://youtu.be/hjCQcwqK9wE
+* Sevish - Longaway People (11EDO) https://youtu.be/VjJgk9r_A_M
+
 
 ---- 
 
@@ -32,7 +34,6 @@ talk ideas
 * show the illuminati images
 
 
-https://youtu.be/VjJgk9r_A_M
 https://youtu.be/23ImVLezV4c
 https://youtu.be/JT0z2nOyUlg
 
