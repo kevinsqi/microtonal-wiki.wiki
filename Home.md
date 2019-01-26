@@ -17,7 +17,7 @@ Play a bunch of examples to explore different tunings.
   * Play it, then try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
 * Sevish - What Year Is This? (19EDO + just intonation) https://youtu.be/hjCQcwqK9wE
 * Sevish - Longaway People (11EDO) https://youtu.be/VjJgk9r_A_M
-
+* Brendan Byrnes - Piece for two 22EDO electric guitars" https://www.youtube.com/watch?v=35ZTvwQG-oA
 
 ---- 
 
