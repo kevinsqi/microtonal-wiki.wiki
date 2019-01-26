@@ -33,9 +33,11 @@ talk ideas
 * demonstrate what the most common microtone software looks like (crazy)
 * show the illuminati images
 
-https://youtu.be/JT0z2nOyUlg
+music to play ideas
 
-funny clip arthur - https://youtu.be/taCNT81k1v8
+* funny clip arthur - https://youtu.be/taCNT81k1v8
+* Microtonal guitar duo https://youtu.be/JT0z2nOyUlg
+
 
 ## References
 
