@@ -44,7 +44,8 @@ music to play ideas
 * 21EDO microtonal industrial https://www.reddit.com/r/microtonal/comments/8sa97q/microtonal_industrial_if_thats_a_thing_21_edo/
 * 19EDO piano piece https://soundcloud.com/sintel-music/piano-piece-in-19-edo
 * Microtonal guitar duo https://youtu.be/JT0z2nOyUlg
-
+* LydianDance/PhrygianNeut.Dance
+17EDO https://soundcloud.com/aaron-krister-johnson/lydiandancephrygianneutdance
 
 ## References
 
