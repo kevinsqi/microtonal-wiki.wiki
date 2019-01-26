@@ -24,7 +24,7 @@ Play a bunch of examples to explore different tunings.
 
 ----
 
-## music and ideas
+## Brainstorming / scratch area
 
 talk ideas
 
@@ -33,8 +33,6 @@ talk ideas
 * demonstrate what the most common microtone software looks like (crazy)
 * show the illuminati images
 
-
-https://youtu.be/23ImVLezV4c
 https://youtu.be/JT0z2nOyUlg
 
 funny clip arthur - https://youtu.be/taCNT81k1v8
