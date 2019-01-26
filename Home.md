@@ -1,16 +1,18 @@
 ## TODO
 
-* Play "juggler" first, try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
-
+* Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
+* Transcribe The Juggler in 19EDO
 
 ## Presentation outline
 
 Briefly describe what microtonal music is. Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar).
 
-Play a bunch of examples to explore
-Kirby Superstar 24EDO (quartertones) 
-https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
+Play a bunch of examples to explore different tunings.
 
+* Kirby Superstar 24EDO (quartertones) https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
+* The Juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
+  * Play it, then try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
+* Sevish - What Year Is This? (19EDO + just intonation) https://youtu.be/hjCQcwqK9wE
 
 ---- 
 talk ideas
@@ -24,10 +26,9 @@ talk ideas
 
 ## music and ideas
 
-the juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
 
 sevish droplet
-https://youtu.be/hjCQcwqK9wE
+
 https://youtu.be/VjJgk9r_A_M
 
 https://youtu.be/23ImVLezV4c
