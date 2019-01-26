@@ -20,6 +20,8 @@ Play a bunch of examples to explore different tunings.
 * Easley Blackwood - 16-notes Andantino (16EDO) https://www.youtube.com/watch?v=odTIoRzbDhA
 * Tom Price - 18EDO brief counterpoint loops (18EDO) https://soundcloud.com/tomprice719/sets/18edo-brief-counterpoint-loops
 * Brendan Byrnes - Piece for two 22EDO electric guitars" (22EDO) https://www.youtube.com/watch?v=35ZTvwQG-oA
+* 72-EDO algorithmic IDM in Pure Data
+ (72EDO) https://www.youtube.com/watch?v=d4t5B6nPQGg
 
 ---- 
 
