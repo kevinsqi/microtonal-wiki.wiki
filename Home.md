@@ -1,6 +1,7 @@
 ## TODO
 
 * Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
+* Read https://daily.bandcamp.com/2018/06/25/a-brief-introduction-to-microtonal-music-on-bandcamp/#more-90883
 * Transcribe The Juggler in 19EDO
 * Transcribe Sevish Droplet?
 
