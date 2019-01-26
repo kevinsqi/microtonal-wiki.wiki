@@ -5,6 +5,14 @@
 
 ## Presentation outline
 
+Briefly describe what microtonal music is. Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar).
+
+Play a bunch of examples to explore
+Kirby Superstar 24EDO (quartertones) 
+https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
+
+
+---- 
 talk ideas
 
 * put on sevish and ask audience what they hear different. bring own bose speaker
@@ -13,9 +21,6 @@ talk ideas
 * show the illuminati images
 
 ----
-
-Kirby Superstar 24EDO (quartertones) 
-https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
 
 ## music and ideas
 
