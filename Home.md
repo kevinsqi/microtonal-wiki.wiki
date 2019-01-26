@@ -36,3 +36,4 @@ orwell[9] = 1, 1.09, 1.166, 1.25, 1.28, 1.375, 1.5, 1.75
 ## References
 
 * Good intro on microtones, going into 19 TET https://www.youtube.com/watch?v=-R9DX_-2JH0&list=PLha3CFvr8SzwlDpGL9MrJcoN8xOHyowsw
+* /r/microtonal subreddit https://www.reddit.com/r/microtonal
