@@ -1,4 +1,10 @@
+## TODO
+
+* Play "juggler" first, try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
+
+
 ## Presentation outline
+
 
 
 ## References
