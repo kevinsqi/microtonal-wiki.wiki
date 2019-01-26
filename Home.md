@@ -14,6 +14,9 @@ talk ideas
 
 ----
 
+Kirby Superstar 24EDO (quartertones) 
+https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
+
 ## music and ideas
 
 the juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
