@@ -15,7 +15,7 @@ Briefly describe what microtonal music is.
 * So what about the notes between these 12 steps? That's what "microtonal music" is about - it explores smaller intervals than the standard half step, or simply different ways to divide up the octave. This "division of the octave" we'll call a "tuning", and we'll call the standard 12 evenly-spaced note tuning, "12 EDO", or "12 equal divisions of the octave".
   * Draw 12EDO as lines dividing a horizontal bar
 * One straightforward way to do this is just to stick notes right in between each 12EDO note. (Draw this)
-* Play Kirby Superstar 24EDO (quartertones) https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
+* Play [Kirby Superstar (24EDO, quartertones)](https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g). Play a small transcription of it on [microharmonic](https://microharmonic.herokuapp.com/)
 
 
 Play a bunch of examples to explore different tunings.
