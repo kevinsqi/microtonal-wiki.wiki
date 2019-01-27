@@ -1,24 +1,27 @@
 ## TODO
 
 * Get microharmonic.com working again, pare it down (unlink composer for now)
-* Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
+* Transcribe a bit of the Kirby song in 24EDO
 * Transcribe The Juggler in 19EDO
 * Transcribe Sevish Droplet?
+* Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
+
 
 ## Presentation outline
 
 Briefly describe what microtonal music is.
 
-* Load up [react-piano](https://www.kevinqi.com/react-piano/). On a piano keyboard, if you play notes step by step, you have 12 steps until you hit the same "pitch" again - a note that sounds the same, but "higher". Show diagram of an octave split into 12.
-* The "interval" between each of these 12 steps is called a "half step" or "semitone"
-* So what about the notes between these 12 steps? That's what "microtonal music" is about - it explores smaller intervals than the standard half step, or simply different ways to divide up the octave.
-* Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar)
+* Load up [react-piano](https://www.kevinqi.com/react-piano/). On a piano keyboard, if you play notes step by step, you have 12 steps until you hit the same "pitch" again - a note that sounds the same, but "higher". Show diagram of an octave split into 12. [Terminology] The "interval" between each of these 12 steps is called a "half step" or "semitone".
+* So what about the notes between these 12 steps? That's what "microtonal music" is about - it explores smaller intervals than the standard half step, or simply different ways to divide up the octave. This "division of the octave" we'll call a "tuning", and we'll call the standard 12 evenly-spaced note tuning, "12 EDO", or "12 equal divisions of the octave".
+  * Draw 12EDO as lines dividing a horizontal bar
+* One straightforward way to do this is just to stick notes right in between each 12EDO note. (Draw this)
+* Play Kirby Superstar 24EDO (quartertones) https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
+
 
 Play a bunch of examples to explore different tunings.
 
 * Sevish - Droplet (53EDO, orwell[9]) https://www.youtube.com/watch?v=xVZy9GUeMqY
   * orwell[9] = 1, 1.09, 1.166, 1.25, 1.28, 1.375, 1.5, 1.75
-* Kirby Superstar 24EDO (quartertones) https://www.youtube.com/watch?t=129s&v=3oL5QKNDT8g
 * The Juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
   * Play it, then try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
 * Sevish - What Year Is This? (19EDO + just intonation) https://youtu.be/hjCQcwqK9wE
@@ -35,7 +38,7 @@ Play a bunch of examples to explore different tunings.
 Talk about the science a bit
 
 * How intervals and frequencies work (logarithmic), cents, etc
-* Just intonation - what it looks like vs 12EDO
+* Non-EDO tunings. Just intonation - what it looks like vs 12EDO.
 
 ---- 
 
