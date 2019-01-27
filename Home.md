@@ -8,7 +8,9 @@
 
 Briefly describe what microtonal music is.
 
-* Load up [react-piano](https://www.kevinqi.com/react-piano/). On a piano keyboard and most instruments, if you go up step by step, you have 12 steps until you hit the same "pitch" again - a note that sounds the same, but "higher".
+* Load up [react-piano](https://www.kevinqi.com/react-piano/). On a piano keyboard, if you play notes step by step, you have 12 steps until you hit the same "pitch" again - a note that sounds the same, but "higher". Show diagram of an octave split into 12.
+* The "interval" between each of these 12 steps is called a "half step" or "semitone"
+* So what about the notes between these 12 steps? That's what "microtonal music" is about - it explores smaller intervals than the standard half step, or simply different ways to divide up the octave.
 * Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar)
 
 Play a bunch of examples to explore different tunings.
@@ -28,6 +30,11 @@ Play a bunch of examples to explore different tunings.
 * ClubhOuseFunk - (19 EDO - microtonal funk) -- DMT https://www.youtube.com/watch?v=6ODu-7eD0-s
 * November Forest (15EDO) https://soundcloud.com/sphinite/november-forest
 * Pop song (Joan Temperament) https://soundcloud.com/jollybard/pop-song
+
+Talk about the science a bit
+
+* How intervals and frequencies work (logarithmic), cents, etc
+* Just intonation - what it looks like vs 12EDO
 
 ---- 
 
