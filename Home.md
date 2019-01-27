@@ -8,6 +8,7 @@
 
 Briefly describe what microtonal music is.
 
+* Load up [react-piano](https://www.kevinqi.com/react-piano/). On a piano keyboard and most instruments, if you go up step by step, you have 12 steps until you hit the same "pitch" again - a note that sounds the same, but "higher".
 * Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar)
 
 Play a bunch of examples to explore different tunings.
