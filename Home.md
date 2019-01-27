@@ -44,6 +44,7 @@ talk ideas
 music to play ideas
 
 * funny clip arthur - https://youtu.be/taCNT81k1v8
+* Fuck it we'll do it live! (Middle eastern fusion) https://considerthesourcemusic.bandcamp.com/track/moisturize-the-situation-2
 * Interwoven symphonic https://soundcloud.com/ulfurh/interwoven-slow-tectonics-premier
 * 21EDO microtonal industrial https://www.reddit.com/r/microtonal/comments/8sa97q/microtonal_industrial_if_thats_a_thing_21_edo/
 * 19EDO piano piece https://soundcloud.com/sintel-music/piano-piece-in-19-edo
