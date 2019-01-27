@@ -1,5 +1,6 @@
 ## TODO
 
+* Get microharmonic.com working again, pare it down (unlink composer for now)
 * Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
 * Transcribe The Juggler in 19EDO
 * Transcribe Sevish Droplet?
