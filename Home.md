@@ -53,5 +53,6 @@ music to play ideas
 
 ## References
 
+* A brief introduction to microtones on Bandcamp https://daily.bandcamp.com/2018/06/25/a-brief-introduction-to-microtonal-music-on-bandcamp/#more-90883
 * Good intro on microtones, going into 19 TET https://www.youtube.com/watch?v=-R9DX_-2JH0&list=PLha3CFvr8SzwlDpGL9MrJcoN8xOHyowsw
 * /r/microtonal subreddit https://www.reddit.com/r/microtonal
