@@ -6,7 +6,9 @@
 
 ## Presentation outline
 
-Briefly describe what microtonal music is. Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar).
+Briefly describe what microtonal music is.
+
+* Visualize the difference between 12EDO and other tunings (draw lines diving a horizontal bar)
 
 Play a bunch of examples to explore different tunings.
 
@@ -27,9 +29,6 @@ Play a bunch of examples to explore different tunings.
 * Pop song (Joan Temperament) https://soundcloud.com/jollybard/pop-song
 
 ---- 
-
-
-----
 
 ## Brainstorming / scratch area
 
