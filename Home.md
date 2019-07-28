@@ -47,6 +47,10 @@ Talk about the science a bit
 * How intervals and frequencies work (logarithmic), cents, etc
 * Non-EDO tunings. Just intonation - what it looks like vs 12EDO.
 
+Talk about code to implement it
+
+* Go over the js code needed to play microtones (livecoding?)
+
 ---- 
 
 ## Brainstorming / scratch area
