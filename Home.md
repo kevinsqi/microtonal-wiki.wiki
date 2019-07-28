@@ -2,6 +2,7 @@
 
 * https://trello.com/c/5J3vBMLC/2719-finish-microtone-blog-post-prep-amino-talk
 * [Develop slides](https://docs.google.com/presentation/d/1ETJkmYeGpEfdWkBxtSEofbPi1aCC0L_82uTEB4VuUhY/edit#slide=id.g4e6ea79f95_0_103)
+  * Generate diagrams with https://www.kevinqi.com/microtonal-diagrams/
 * Use https://codesandbox.io/s/wo1p4100ow to play regular piano
 * Get microharmonic.com working again, pare it down (unlink composer for now)
 * Transcribe a bit of the Kirby song in 24EDO
