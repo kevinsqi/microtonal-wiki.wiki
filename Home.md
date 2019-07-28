@@ -9,7 +9,9 @@
 * Transcribe Sevish Droplet?
 * Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
 
-## Presentation name: "Anything but 12 - the unusual world of microtones"
+## Presentation name
+
+* Anything but 12 - the world of microtonal music
 
 ## Presentation outline
 
