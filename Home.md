@@ -2,12 +2,12 @@
 
 * [Develop slides](https://docs.google.com/presentation/d/1ETJkmYeGpEfdWkBxtSEofbPi1aCC0L_82uTEB4VuUhY/edit#slide=id.g4e6ea79f95_0_103)
   * Generate diagrams with https://www.kevinqi.com/microtonal-diagrams/
+  * Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
 * Use https://codesandbox.io/s/wo1p4100ow to play regular piano
 * Get microharmonic.com working again, pare it down (unlink composer for now)
 * Transcribe a bit of the Kirby song in 24EDO
 * Transcribe The Juggler in 19EDO
 * Transcribe Sevish Droplet?
-* Get stuff from blog post https://medium.com/p/2e4b6ad441ca/edit
 
 ## Presentation name
 
