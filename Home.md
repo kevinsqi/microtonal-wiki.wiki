@@ -32,7 +32,6 @@ Play a bunch of examples to explore different tunings.
 * The Juggler - https://soundcloud.com/aaron-krister-johnson/the-juggler
   * Play it, then try to play it on normal piano, then try it on 19edo piano. TRANSCRIBE in 19edo
 * Sevish - What Year Is This? (19EDO + just intonation) https://youtu.be/hjCQcwqK9wE
-* Sevish - Longaway People (11EDO) https://youtu.be/VjJgk9r_A_M
 * Easley Blackwood - 16-notes Andantino (16EDO) https://www.youtube.com/watch?v=odTIoRzbDhA
 * Tom Price - 18EDO brief counterpoint loops (18EDO) https://soundcloud.com/tomprice719/sets/18edo-brief-counterpoint-loops
 * Brendan Byrnes - Piece for two 22EDO electric guitars" (22EDO) https://www.youtube.com/watch?v=35ZTvwQG-oA
@@ -42,6 +41,9 @@ Play a bunch of examples to explore different tunings.
 * November Forest (15EDO) https://soundcloud.com/sphinite/november-forest
 * Pop song (Joan Temperament) https://soundcloud.com/jollybard/pop-song
 * Little Dragon - Nightlight https://www.youtube.com/watch?v=hYoqmekjTIU
+* Sevish - Make a Dream (11EDO) https://youtu.be/kuwv7qH4s6U?t=40
+* Sevish - Longaway People (11EDO) https://youtu.be/VjJgk9r_A_M
+
 
 Talk about the science a bit
 
