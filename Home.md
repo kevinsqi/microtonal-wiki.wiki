@@ -8,6 +8,9 @@
 * Transcribe a bit of the Kirby song in 24EDO
 * Transcribe The Juggler in 19EDO
 * Transcribe Sevish Droplet?
+* Submit talk
+  * WaffleJS
+  * Nerd Nite
 
 ## Presentation name
 
